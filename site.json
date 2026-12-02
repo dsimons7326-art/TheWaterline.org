@@ -8,29 +8,31 @@
   "categories": {
     "home-kitchen": {
       "label": "Home & Kitchen",
-      "intro": ""
+      "intro": "Kitchen gadgets and storage ideas that actually earn their counter space."
     },
     "wellness-selfcare": {
       "label": "Wellness & Self-Care",
-      "intro": ""
+      "intro": "Small, honest upgrades for hair, skin and the daily routine."
     },
     "smart-home-tech": {
       "label": "Smart Home & Tech",
-      "intro": ""
+      "intro": "Gadgets that make home life easier, without the hype."
     },
     "florida-outdoor": {
       "label": "Florida & Outdoor Living",
-      "intro": ""
+      "intro": "Practical finds for warm-weather and outdoor homes."
     }
   },
   "home": {
-    "eyebrow": "Trending this week",
-    "headline": "What people are looking for right now",
-    "intro": "Fresh picks and guides based on this week's search and video trends.",
-    "featured_week": "",
+    "eyebrow": "Trending the week of Nov 30",
+    "headline": "Hard water fixes and kitchen finds people are searching for",
+    "intro": "This week people are looking up shower filters, multi-function kitchen cutters and smarter food storage. Here's what's worth buying and what to skip.",
+    "featured_week": "2026-11-30",
     "category_order": [
       "home-kitchen",
-      "wellness-selfcare"
+      "wellness-selfcare",
+      "smart-home-tech",
+      "florida-outdoor"
     ]
   }
 }
