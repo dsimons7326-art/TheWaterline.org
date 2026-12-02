@@ -1,0 +1,36 @@
+{
+  "title": "The Waterline",
+  "tagline": "Useful finds for home, wellness and everyday living.",
+  "base_url": "https://thewaterline.org",
+  "accent": "#0e7c86",
+  "footer_disclosure": "Some links on this site are affiliate links: we may earn a commission at no extra cost to you.",
+  "disclosure_page": "Some links on The Waterline are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. We only link to products that fit the topic of the post. Commissions never change what we write.\n\nSome images on this site are AI-generated and are labelled as such under the image. Stock photos are credited under each image.",
+  "categories": {
+    "home-kitchen": {
+      "label": "Home & Kitchen",
+      "intro": ""
+    },
+    "wellness-selfcare": {
+      "label": "Wellness & Self-Care",
+      "intro": ""
+    },
+    "smart-home-tech": {
+      "label": "Smart Home & Tech",
+      "intro": ""
+    },
+    "florida-outdoor": {
+      "label": "Florida & Outdoor Living",
+      "intro": ""
+    }
+  },
+  "home": {
+    "eyebrow": "Trending this week",
+    "headline": "What people are looking for right now",
+    "intro": "Fresh picks and guides based on this week's search and video trends.",
+    "featured_week": "",
+    "category_order": [
+      "home-kitchen",
+      "wellness-selfcare"
+    ]
+  }
+}

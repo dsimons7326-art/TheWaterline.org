@@ -1,0 +1,52 @@
+/* Blog theme. --accent is set per build from site.json "accent". */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1d2327;background:#fafaf7}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+.site-header{background:#fff;border-bottom:1px solid #e6e6e0;position:sticky;top:0;z-index:5}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.3rem;text-decoration:none;color:#1d2327;letter-spacing:-.01em}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{text-decoration:none;color:#3c4448;padding:6px 10px;border-radius:999px;font-size:.92rem}
+.nav a:hover,.nav a.active{background:color-mix(in srgb,var(--accent) 14%,white);color:var(--accent)}
+
+.hero{padding:48px 0 28px}
+.hero .eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;font-weight:700;color:var(--accent)}
+.hero h1{font-size:clamp(2rem,4.5vw,3rem);line-height:1.12;margin:.3em 0 .35em;letter-spacing:-.02em}
+.hero p{font-size:1.12rem;color:#4b5459;max-width:680px;margin:0}
+
+.section{margin:36px 0}
+.section h2{font-size:1.35rem;margin:0 0 14px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.section h2 a{font-size:.9rem;font-weight:500}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.grid.featured{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{background:#fff;border:1px solid #e6e6e0;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.card a{text-decoration:none;color:inherit;display:flex;flex-direction:column;height:100%}
+.card .thumb{aspect-ratio:1.91/1;background:#eceae4;object-fit:cover;width:100%}
+.card .body{padding:14px 16px 18px}
+.card .tag{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.card h3{font-size:1.08rem;line-height:1.3;margin:.3em 0}
+.card p{font-size:.93rem;color:#5a6368;margin:0}
+.badge{display:inline-block;background:var(--accent);color:#fff;font-size:.7rem;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle;text-transform:uppercase;letter-spacing:.05em}
+
+.post{max-width:720px;margin:36px auto 60px}
+.post h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin:.2em 0 .3em}
+.post .meta{color:#6b7479;font-size:.9rem}
+.post figure{margin:24px 0}
+.post figure img{border-radius:12px;width:100%}
+.post figcaption{font-size:.8rem;color:#6b7479;margin-top:6px}
+.post h2{margin-top:1.8em;font-size:1.45rem}
+.post h3{margin-top:1.4em}
+.post blockquote{margin:1.2em 0;padding:.4em 1em;border-left:4px solid var(--accent);background:#fff;color:#3c4448}
+.post code{background:#efeee9;padding:1px 5px;border-radius:4px;font-size:.9em}
+.disclosure-box{background:color-mix(in srgb,var(--accent) 8%,white);border:1px solid color-mix(in srgb,var(--accent) 30%,white);border-radius:10px;padding:10px 14px;font-size:.88rem;margin:18px 0}
+.ai-label{font-weight:700}
+
+.site-footer{border-top:1px solid #e6e6e0;margin-top:40px;padding:26px 0;color:#6b7479;font-size:.88rem;background:#fff}
+@media (max-width:600px){.hero{padding:30px 0 16px}.header-row{padding:10px 0}}
+.post a.tag{text-decoration:none;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}

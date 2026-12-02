@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$page_title</title>
+<meta name="description" content="$description">
+<link rel="canonical" href="$canonical">
+<meta property="og:title" content="$page_title">
+<meta property="og:description" content="$description">
+<meta property="og:type" content="$og_type">
+<meta property="og:url" content="$canonical">
+$og_image
+<link rel="alternate" type="application/rss+xml" title="$site_title" href="$root/feed.xml">
+<link rel="stylesheet" href="$root/assets/style.css">
+<style>:root{--accent:$accent;}</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="$root/">$site_title</a>
+    <nav class="nav">$nav</nav>
+  </div>
+</header>
+<main class="wrap">
+$content
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>$footer_disclosure <a href="$root/disclosure/">Full disclosure</a>.</p>
+    <p>&copy; $year $site_title &middot; <a href="$root/feed.xml">RSS</a></p>
+  </div>
+</footer>
+</body>
+</html>
