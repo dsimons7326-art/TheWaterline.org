@@ -29,18 +29,18 @@
     }
   },
   "home": {
-    "eyebrow": "Trending the week of Dec 21",
-    "headline": "Hydration recipes, and the water they are made with",
-    "intro": "Pinterest's Elixir Era has people saving infused ice and buying electrolyte powders. Here is what to mix, what the labels do not tell you, and how to start with better water.",
-    "featured_week": "2026-12-21",
+    "eyebrow": "Trending the week of Dec 22",
+    "headline": "Hard water, and the drinks people are making with it",
+    "intro": "Infused water dispensers and café-style cold drinks are the pins of the week. Before the recipes, a plain look at what hard water does in a Florida home and which fixes actually work.",
+    "featured_week": "2026-12-22",
     "cta": [
       {"label": "Start with your water", "href": "/category/water-filters/"},
       {"label": "Read this week's edition", "href": "/#trending"}
     ],
     "category_order": [
       "water-filters",
-      "wellness-selfcare",
       "home-kitchen",
+      "wellness-selfcare",
       "florida-outdoor",
       "smart-home-tech"
     ]
