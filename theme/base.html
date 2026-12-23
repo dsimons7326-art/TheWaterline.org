@@ -30,18 +30,22 @@ $content
     <div>
       <p class="eyebrow">The weekly edition</p>
       <h2>A new edition most weeks</h2>
-      <p>Water, kitchen and everyday finds, written to be useful on its own. Follow by RSS or start with the water section.</p>
+      <p>Get each new edition by email: water, kitchen and everyday finds, written to be useful on their own.</p>
     </div>
-    <div class="cta-actions">
-      <a class="btn btn-primary" href="$root/feed.xml">Follow by RSS</a>
-      <a class="btn btn-ghost" href="$root/category/water-filters/">Water filters</a>
-    </div>
+    <form class="signup" action="https://app.kit.com/forms/KIT_FORM_ID/subscriptions" method="post">
+      <label for="signup-email">Email address</label>
+      <div class="signup-row">
+        <input id="signup-email" type="email" name="email_address" placeholder="you@example.com" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">Sign up</button>
+      </div>
+      <p class="signup-note">Unsubscribe any time. See the <a href="$root/privacy/">privacy page</a>.</p>
+    </form>
   </div>
 </section>
 <footer class="site-footer">
   <div class="wrap">
     <p>$footer_disclosure <a href="$root/disclosure/">Full disclosure</a>.</p>
-    <p>&copy; $year $site_title &middot; <a href="$root/feed.xml">RSS</a></p>
+    <p>&copy; $year $site_title &middot; <a href="$root/privacy/">Privacy</a> &middot; <a href="$root/feed.xml">RSS</a></p>
   </div>
 </footer>
 </body>
