@@ -1,7 +1,7 @@
 ---
 title: Water Filters & Personal Purifiers
 description: How home water filters and portable purifiers differ, what the certifications mean, and how to pick one for your water.
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 ## Start with what's in your water

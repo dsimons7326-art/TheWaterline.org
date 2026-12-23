@@ -4,7 +4,7 @@ Hermes picks from here when the week's trends have no water topic. Tick a topic 
 
 - [x] Pitcher vs faucet-mount filters: which fits your kitchen
 - [ ] Reverse osmosis at home: pros, cons and the water it wastes
-- [ ] Best water filter setup for hard water in Florida
+- [x] Best water filter setup for hard water in Florida
 - [ ] Hurricane kit water: storage, purifiers and what to pack
 - [ ] Filter straws vs squeeze filters vs purifier bottles for camping and travel
 - [ ] How to read your water quality report (Consumer Confidence Report)
