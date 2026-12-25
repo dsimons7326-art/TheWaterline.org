@@ -7,7 +7,7 @@
 
 :root{
   --accent:#3f5a37;              /* overridden per build from site.json accent */
-  --accent-2:#a2683f;            /* clay: secondary warm note, used sparingly */
+  --accent-2:#8d5730;            /* clay: secondary warm note, used sparingly */
   --paper:#f3eddd;               /* earth paper: warm sand */
   --paper-2:#faf6ea;             /* raised panels: cards, inputs */
   --soft:#e3e6d2;                /* sage tint panel: badges, hovers */
