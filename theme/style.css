@@ -1,17 +1,19 @@
 /* The Waterline theme.
-   Design language: warm editorial magazine. Cream paper, charcoal ink,
-   one burnt-sienna accent, oversized tight display headings, squared
-   photo blocks and hairline rules instead of cards with shadows.
+   Design language: warm editorial magazine in earth tones. Sand paper,
+   deep olive ink, plant-green accent with a clay note, oversized tight
+   display headings, squared photo blocks and hairline rules instead of
+   cards with shadows.
    --accent comes from site.json at build time; the other tokens live here. */
 
 :root{
-  --accent:#a74209;              /* overridden per build from site.json accent */
-  --paper:#faefdf;               /* cream canvas (deck background) */
-  --paper-2:#fffaf1;             /* raised panels: cards, inputs */
-  --soft:#f3e4cd;                /* tint panel: badges, hovers */
-  --ink:#282a29;                 /* deck charcoal */
-  --muted:#6e6455;               /* warm grey text */
-  --line:#e2d3bc;                /* hairline rule */
+  --accent:#3f5a37;              /* overridden per build from site.json accent */
+  --accent-2:#8d5730;            /* clay: secondary warm note, used sparingly */
+  --paper:#f3eddd;               /* earth paper: warm sand */
+  --paper-2:#faf6ea;             /* raised panels: cards, inputs */
+  --soft:#e3e6d2;                /* sage tint panel: badges, hovers */
+  --ink:#22261d;                 /* deep olive charcoal */
+  --muted:#5e6454;               /* sage grey text */
+  --line:#d8d2bd;                /* hairline rule */
   --radius:4px;
   --radius-sm:3px;
   --wrap:1120px;
@@ -58,12 +60,12 @@ img{max-width:100%;height:auto;display:block}
 .card{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,border-color .18s}
 .card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 40%,var(--line))}
 .card a{text-decoration:none;color:inherit;display:flex;flex-direction:column;height:100%}
-.card .thumb{aspect-ratio:4/3;background:var(--soft);object-fit:cover;width:100%;filter:saturate(.94)}
+.card .thumb{aspect-ratio:4/3;background:var(--soft);object-fit:cover;width:100%;filter:saturate(.9) contrast(1.02)}
 .card .body{padding:18px 20px 22px}
 .card .tag{font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.18em;color:var(--accent)}
 .card h3{font-family:var(--display);font-size:1.16rem;line-height:1.26;letter-spacing:-.02em;margin:.5em 0 .4em;font-weight:800}
 .card p{font-size:.92rem;color:var(--muted);margin:0}
-.badge{display:inline-block;background:var(--accent);color:var(--paper-2);font-size:.6rem;font-weight:800;padding:3px 8px;border-radius:2px;margin-left:8px;vertical-align:middle;text-transform:uppercase;letter-spacing:.14em}
+.badge{display:inline-block;background:var(--accent-2);color:var(--paper-2);font-size:.6rem;font-weight:800;padding:3px 8px;border-radius:2px;margin-left:8px;vertical-align:middle;text-transform:uppercase;letter-spacing:.14em}
 
 /* ---------- call to action band ---------- */
 .cta-band{background:var(--ink);color:var(--paper);border-radius:var(--radius);padding:clamp(38px,5vw,64px) clamp(24px,5vw,60px);margin:clamp(52px,6vw,84px) 0 44px;display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}
@@ -83,7 +85,7 @@ img{max-width:100%;height:auto;display:block}
 .signup input:focus-visible,.signup .btn:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 60%,var(--paper));outline-offset:2px}
 .signup .btn{font-family:inherit;cursor:pointer}
 .cta-band .signup-note{font-size:.8rem;margin-top:12px;color:color-mix(in srgb,var(--paper) 66%,var(--ink))}
-.cta-band .signup-note a{color:var(--paper)}
+.cta-band .signup-note a{color:color-mix(in srgb,var(--soft) 70%,var(--paper))}
 
 /* ---------- article page ---------- */
 .post{max-width:700px;margin:clamp(34px,4vw,56px) auto 72px}
@@ -98,10 +100,10 @@ img{max-width:100%;height:auto;display:block}
 .post p,.post li{color:#2b2c2a}
 .post ul,.post ol{padding-left:1.15em}
 .post li{margin:.35em 0}
-.post blockquote{margin:1.7em 0;padding:20px 24px;border-left:3px solid var(--accent);background:var(--paper-2);border-radius:0 var(--radius-sm) var(--radius-sm) 0;color:#2b2c2a;font-size:1.02rem}
+.post blockquote{margin:1.7em 0;padding:20px 24px;border-left:3px solid var(--accent-2);background:var(--paper-2);border-radius:0 var(--radius-sm) var(--radius-sm) 0;color:#2b2c2a;font-size:1.02rem}
 .post code{background:var(--soft);padding:2px 6px;border-radius:2px;font-size:.9em}
 .post hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
-.disclosure-box{background:var(--paper-2);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:2px;padding:13px 16px;font-size:.82rem;color:var(--muted);margin:24px 0}
+.disclosure-box{background:var(--paper-2);border:1px solid var(--line);border-left:3px solid var(--accent-2);border-radius:2px;padding:13px 16px;font-size:.82rem;color:var(--muted);margin:24px 0}
 .ai-label{font-weight:800}
 
 /* ---------- footer ---------- */
@@ -109,7 +111,7 @@ img{max-width:100%;height:auto;display:block}
 .site-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:28px}
 .site-footer p{margin:0}
 .site-footer a{color:var(--muted);text-decoration:none}
-.site-footer a:hover{color:var(--ink)}
+.site-footer a:hover{color:var(--accent)}
 
 @media (max-width:640px){
   .header-row{min-height:0;gap:8px;padding-top:14px;padding-bottom:10px}
