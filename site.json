@@ -2,13 +2,14 @@
   "title": "The Waterline",
   "tagline": "Useful finds for home, wellness and everyday living.",
   "base_url": "https://thewaterline.org",
-  "accent": "#2f8f24",
+  "accent": "#a74209",
   "footer_disclosure": "Some links on this site are affiliate links: we may earn a commission at no extra cost to you.",
   "disclosure_page": "Some links on The Waterline are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. We only link to products that fit the topic of the post. Commissions never change what we write.\n\nSome images on this site are AI-generated and are labelled as such under the image. Stock photos are credited under each image.",
+  "privacy_page": "## Email sign-up\n\nIf you sign up, we collect your email address and use it to send you new editions of The Waterline. We do not sell your address.\n\nOur emails are sent through Kit, which stores the subscriber list for us and may record things such as when you signed up and whether an email was opened. [Kit's privacy policy](https://kit.com/privacy) explains how it handles that data.\n\nEvery email has an unsubscribe link. To have your address deleted, reply to any email and ask.\n\n## Visiting the site\n\nThis site is hosted by Cloudflare, which processes technical details such as your IP address to deliver pages and block abuse. Some photos load from Unsplash, which receives the same kind of technical details.\n\n## Links to other sites\n\nSome links are affiliate links. If you follow one, the store may use cookies to record that you came from here. See the [disclosure page](/disclosure/).",
   "categories": {
     "home-kitchen": {
       "label": "Home & Kitchen",
-      "intro": "Kitchen gadgets and storage ideas that actually earn their counter space."
+      "intro": "Kitchen appliances and gadgets that earn their counter space, tested one at a time."
     },
     "wellness-selfcare": {
       "label": "Wellness & Self-Care",
@@ -29,17 +30,23 @@
     }
   },
   "home": {
-    "eyebrow": "Trending the week of Dec 22",
-    "headline": "Hard water, and the drinks people are making with it",
-    "intro": "Infused water dispensers and café-style cold drinks are the pins of the week. Before the recipes, a plain look at what hard water does in a Florida home and which fixes actually work.",
-    "featured_week": "2026-12-22",
+    "eyebrow": "The week of Dec 24",
+    "headline": "Coffee machines that earn the counter space",
+    "intro": "A new look, and a new lead story: three coffee makers used side by side in one kitchen, and which one is worth the money. The water section carries on below.",
+    "featured_week": "2026-12-24",
     "cta": [
-      {"label": "Start with your water", "href": "/category/water-filters/"},
-      {"label": "Read this week's edition", "href": "/#trending"}
+      {
+        "label": "Read the coffee makers story",
+        "href": "/posts/best-coffee-makers-2026/"
+      },
+      {
+        "label": "Start with your water",
+        "href": "/category/water-filters/"
+      }
     ],
     "category_order": [
-      "water-filters",
       "home-kitchen",
+      "water-filters",
       "wellness-selfcare",
       "florida-outdoor",
       "smart-home-tech"
