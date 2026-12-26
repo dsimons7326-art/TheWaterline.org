@@ -44,7 +44,7 @@ This is where most shopping goes wrong. Filter certifications tell you what a pr
 
 **A whole-house sediment or carbon filter** does not soften water. Sediment filters catch particles; carbon handles chlorine, taste and odour. Useful, but the scale stays.
 
-**A reverse osmosis system** removes the widest range of dissolved material, hardness included, but it treats one tap — usually the drinking water tap — and it wastes some water in the process. Reverse osmosis is certified under NSF/ANSI 58. Countertop units are a real option if you want better-tasting drinking water without plumbing in a softener. [Check countertop RO options](AFFILIATE:aquatru-countertop).
+**A reverse osmosis system** removes the widest range of dissolved material, hardness included, but it treats one tap — usually the drinking water tap — and it wastes some water in the process. Reverse osmosis is certified under NSF/ANSI 58. Countertop units are a real option if you want better-tasting drinking water without plumbing in a softener. [Check countertop RO options](AFFILIATE:waterdrop-countertop-ro).
 
 **A pitcher or faucet filter** does not soften water either. Those are certified under NSF/ANSI 42 (taste and odour) and 53 (health-related contaminants such as lead), not as softeners. That does not make them useless — it makes them the wrong tool for scale.
 

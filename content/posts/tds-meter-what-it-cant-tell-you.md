@@ -51,7 +51,7 @@ A pitcher certified only to 42 cannot be described as removing lead, no matter w
 
 More than 93% of Floridians drink groundwater, and two problems dominate: hardness, and hydrogen sulphide — the rotten-egg smell. Neither is a TDS question. Hard water is calcium and magnesium, and it is a nuisance rather than a health issue; sulphur is a taste and odour problem. If either is your complaint, a softener or an oxidation/ filtration step is the tool, not a TDS pen.
 
-If you want a filter matched to hard or well water: [Check the price of a well-water filter system](AFFILIATE:springwell-well-water). For lead and PFAS reduction, look for the 53 certification on the specific model: [Check the price of a certified pitcher](AFFILIATE:epic-water-filters). For a countertop reverse-osmosis unit, which is what a TDS pen is actually good for verifying: [Check the price of a countertop RO system](AFFILIATE:aquatru-countertop).
+If you want a filter matched to hard or well water: [Check the price of a well-water filter system](AFFILIATE:springwell-well-water). For lead and PFAS reduction, look for the 53 certification on the specific model: [Check the price of a certified pitcher](AFFILIATE:epic-water-filters). For a countertop reverse-osmosis unit, which is what a TDS pen is actually good for verifying: [Check the price of a countertop RO system](AFFILIATE:waterdrop-countertop-ro).
 
 ## Bottom line
 
