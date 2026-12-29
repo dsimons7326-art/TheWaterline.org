@@ -30,14 +30,14 @@
     }
   },
   "home": {
-    "eyebrow": "The week of Dec 24",
-    "headline": "Coffee machines that earn the counter space",
-    "intro": "A new look, and a new lead story: three coffee makers used side by side in one kitchen, and which one is worth the money. The water section carries on below.",
-    "featured_week": "2026-12-24",
+    "eyebrow": "Trending the week of Dec 28",
+    "headline": "Small-space storage, countertop herbs and a shower filter check",
+    "intro": "New this week: a storage guide for the January closet clear-out, what a countertop herb kit actually grows (and what dies), and a fresh look at shower filters — the strongest buying signal in this week's data. The water section carries on below.",
+    "featured_week": "2026-12-28",
     "cta": [
       {
-        "label": "Read the coffee makers story",
-        "href": "/posts/best-coffee-makers-2026/"
+        "label": "Fix the closet first",
+        "href": "/posts/shoe-organizer-for-closet/"
       },
       {
         "label": "Start with your water",
@@ -46,8 +46,8 @@
     ],
     "category_order": [
       "home-kitchen",
-      "water-filters",
       "wellness-selfcare",
+      "water-filters",
       "florida-outdoor",
       "smart-home-tech"
     ]
