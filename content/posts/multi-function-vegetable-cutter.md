@@ -4,6 +4,10 @@ date: 2026-11-30
 category: home-kitchen
 description: Multi-function vegetable cutters are trending for the holidays. Here's what the 16-in-1 makers actually replace, what they don't, and who should skip them.
 trend_week: 2026-11-30
+image: /images/multi-function-vegetable-cutter.jpg
+image_alt: a vegetable chopper with cut vegetables on a kitchen counter, photo style, no text, no logos, no people
+image_credit: ""
+image_ai: true
 affiliate: true
 tags: [vegetable cutter, kitchen gadgets, meal prep]
 ---

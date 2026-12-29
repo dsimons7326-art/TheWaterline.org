@@ -1,7 +1,7 @@
 ---
 title: Water Filters & Personal Purifiers
 description: How home water filters and portable purifiers differ, what the certifications mean, and how to pick one for your water.
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 
 ## Start with what's in your water
@@ -18,7 +18,7 @@ Every public water system in the US publishes a yearly water quality report (a C
 - **Pitchers and dispensers:** cheap and easy, slow, small capacity.
 - **Faucet-mount:** filters as you pour, fits most standard faucets.
 - **Under-sink:** more capacity, out of sight, needs installing.
-- **Reverse osmosis:** removes the widest range of dissolved contaminants, wastes some water, needs space under the sink.
+- **Reverse osmosis:** removes the widest range of dissolved contaminants, wastes some water, needs space under the sink. Countertop units need no plumbing and no installer, but they are slower and hold less.
 - **Whole-house:** treats every tap, usually for sediment, chlorine or hard water rather than drinking-water contaminants.
 - **Personal and portable:** bottles, straws, squeeze and pump filters, and purifiers for travel, the outdoors and emergencies.
 

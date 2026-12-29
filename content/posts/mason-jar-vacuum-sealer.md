@@ -4,6 +4,10 @@ date: 2026-11-30
 category: home-kitchen
 description: A hand-held vacuum sealer that works with the mason jars you already own. What it does well, where it falls short, and why it's trending now.
 trend_week: 2026-11-30
+image: https://images.unsplash.com/photo-1645567454567-901dc409551b?ixid=M3wxMTY4MjU5fDB8MXxzZWFyY2h8MXx8bWFzb24lMjBqYXJzJTIwcGFudHJ5JTIwc2hlbGZ8ZW58MXwwfHx8MTc5ODU0MzM1OHww&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&fm=jpg
+image_alt: a row of jars filled with different types of food
+image_credit: Photo by [Steven Ungermann](https://unsplash.com/@steveungermann?utm_source=thewaterline&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=thewaterline&utm_medium=referral)
+image_ai: false
 affiliate: true
 tags: [mason jars, vacuum sealer, food storage]
 ---
