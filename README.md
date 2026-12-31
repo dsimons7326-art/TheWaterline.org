@@ -1,6 +1,6 @@
 # The Waterline
 
-Useful finds for home, wellness and everyday living.
+Plain-English guides to home water filters, hard water, kitchen gear and everyday wellness: what labels mean, what to check and what to skip.
 
 This repo holds the source and the built pages for my blog, [thewaterline.org](https://thewaterline.org). Each weekly edition is saved here as a set of posts.
 
@@ -10,7 +10,7 @@ This repo holds the source and the built pages for my blog, [thewaterline.org](h
 | --- | --- |
 | `content/posts/` | The posts, one Markdown file each. **Write and edit here.** |
 | `static/images/` | Original images for the posts |
-| `site.json` | Site title, categories, homepage headline and featured week |
+| `site.json` | Site title, home page search title (`home_title`), About page text (`about_page`), categories, homepage headline and featured week |
 | `affiliate_links.json` | Affiliate link names and their real URLs |
 | `theme/` | Page template and styles |
 | `public/` | The finished website. Generated, so don't edit it by hand. |
@@ -27,7 +27,8 @@ This repo holds the source and the built pages for my blog, [thewaterline.org](h
 3. Put post images in `static/images/`.
 4. Update `headline`, `intro` and `featured_week` in `site.json`.
 5. Rebuild the site so `public/` has the new pages.
-6. Open a pull request into `main`, check it, and merge.
+6. Check that the rebuild kept the home page `<title>` (`home_title`), `public/about/index.html` (`about_page`) and its line in `public/sitemap.xml`. Restore them if the build script does not support those fields yet.
+7. Open a pull request into `main`, check it, and merge.
 
 Older posts stay in `content/posts/`, so past editions are never lost.
 
